@@ -1,0 +1,12 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+.env.*
+.DS_Store
+Thumbs.db
+node_modules/
+comment-history.csv
+bulk-results.csv
+!examples/bulk-results.csv
+toxic-checker-model.json

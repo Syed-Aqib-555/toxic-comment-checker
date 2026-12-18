@@ -1,0 +1,4 @@
+﻿"Source","Data row","Comment","Prediction","Toxicity (%)","Model categories","Phrase categories","Highlighted phrases","Polite suggestion"
+"CSV","1","Thank you for sharing your thoughts.","Non-Toxic","26.41","","","",""
+"CSV","2","You are an idiot and I hate you","Toxic","72.32","Abusive","Abusive","idiot | hate you","I disagree with your point. Could you explain how you reached that conclusion?"
+"CSV","3","zzzzzzzz","Unscored","","","","",""
